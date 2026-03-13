@@ -10,7 +10,7 @@
 
     <style name="Theme.EcolimApp.Splash" parent="Theme.SplashScreen">
         <item name="windowSplashScreenBackground">@color/ecolim_grey_dark</item>
-        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher_round</item>
         <item name="postSplashScreenTheme">@style/Theme.EcolimApp</item>
     </style>
 </resources>
