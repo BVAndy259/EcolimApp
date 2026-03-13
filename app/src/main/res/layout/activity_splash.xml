@@ -26,6 +26,7 @@
         android:layout_height="wrap_content"
         android:text="Gestión de Residuos Sólidos"
         android:textColor="@color/ecolim_grey_medium"
+        android:textStyle="bold"
         android:textSize="13sp"/>
 
     <ProgressBar

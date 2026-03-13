@@ -6,6 +6,8 @@
     <color name="ecolim_grey_medium">#757575</color>
     <color name="ecolim_grey_light">#F5F5F5</color>
     <color name="ecolim_white">#FFFFFF</color>
+    <color name="ecolim_opacity2">#4DFFFFFF</color>
+    <color name="ecolim_opacity1">#80FFFFFF</color>
     <color name="ecolim_black">#1A1A1A</color>
 
     <color name="colorPrimary">#4ECDC4</color>

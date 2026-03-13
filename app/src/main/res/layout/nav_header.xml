@@ -7,11 +7,10 @@
     android:padding="20dp"
     android:background="@color/ecolim_grey_dark">
 
-    <!-- Logo en el drawer -->
     <ImageView
         android:layout_width="60dp"
         android:layout_height="60dp"
-        android:src="@drawable/logo_ecolim"
+        android:src="@drawable/lg_icono"
         android:scaleType="fitCenter"
         android:contentDescription="Logo ECOLIM"
         android:layout_marginBottom="8dp"/>
@@ -37,10 +36,10 @@
     <TextView
         android:id="@+id/tvNavRol"
         android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
+        android:layout_height="26dp"
+        android:layout_marginTop="2dp"
         android:text="Trabajador"
         android:textColor="@color/ecolim_grey_medium"
-        android:textSize="11sp"
-        android:layout_marginTop="2dp"/>
+        android:textSize="11sp" />
 
 </LinearLayout>

@@ -4,9 +4,8 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="@color/ecolim_grey_light">
+    android:background="@drawable/fondo_login_overlay">
 
-    <!-- Header con logo -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="170dp"
@@ -17,7 +16,7 @@
         <ImageView
             android:layout_width="64dp"
             android:layout_height="64dp"
-            android:src="@drawable/logo_ecolim"
+            android:src="@drawable/lg_icono"
             android:scaleType="fitCenter"
             android:contentDescription="Logo ECOLIM"
             android:layout_marginBottom="10dp"/>
@@ -41,7 +40,6 @@
             android:layout_marginTop="2dp"/>
     </LinearLayout>
 
-    <!-- Info cuenta -->
     <androidx.cardview.widget.CardView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -100,7 +98,6 @@
         </LinearLayout>
     </androidx.cardview.widget.CardView>
 
-    <!-- Botón cerrar sesión -->
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btnCerrarSesion"
         android:layout_width="match_parent"
@@ -109,5 +106,4 @@
         android:text="Cerrar Sesión"
         android:backgroundTint="@color/ecolim_grey_dark"
         android:textColor="@color/ecolim_white"/>
-
 </LinearLayout>
