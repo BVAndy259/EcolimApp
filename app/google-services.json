@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "101288531612",
+    "project_id": "ecolimapp-698e8",
+    "storage_bucket": "ecolimapp-698e8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:101288531612:android:4ca0fac2590db924683f59",
+        "android_client_info": {
+          "package_name": "com.ecolim.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnpNwu9x8WnRRfEfoTvBOG5UpySxc6pus"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

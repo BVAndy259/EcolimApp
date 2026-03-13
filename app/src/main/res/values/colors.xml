@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ecolim_mint">#4ECDC4</color>
+    <color name="ecolim_mint_dark">#38B2AA</color>
+    <color name="ecolim_grey_dark">#3D3D3D</color>
+    <color name="ecolim_grey_medium">#757575</color>
+    <color name="ecolim_grey_light">#F5F5F5</color>
+    <color name="ecolim_white">#FFFFFF</color>
+    <color name="ecolim_black">#1A1A1A</color>
+
+    <color name="colorPrimary">#4ECDC4</color>
+    <color name="colorPrimaryDark">#38B2AA</color>
+    <color name="colorAccent">#3D3D3D</color>
+
+    <color name="residuo_organico">#81C784</color>
+    <color name="residuo_plastico">#4ECDC4</color>
+    <color name="residuo_metal">#90A4AE</color>
+    <color name="residuo_vidrio">#4DD0E1</color>
+    <color name="residuo_peligroso">#E57373</color>
+</resources>

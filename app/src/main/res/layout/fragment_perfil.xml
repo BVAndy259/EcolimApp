@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/ecolim_grey_light">
+
+    <!-- Header con logo -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="170dp"
+        android:background="@color/ecolim_grey_dark"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <ImageView
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:src="@drawable/logo_ecolim"
+            android:scaleType="fitCenter"
+            android:contentDescription="Logo ECOLIM"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:id="@+id/tvPerfilNombre"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nombre Usuario"
+            android:textColor="@color/ecolim_white"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvPerfilRol"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Trabajador"
+            android:textColor="@color/ecolim_mint"
+            android:textSize="13sp"
+            android:layout_marginTop="2dp"/>
+    </LinearLayout>
+
+    <!-- Info cuenta -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        app:cardCornerRadius="8dp"
+        app:cardElevation="2dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Información de la cuenta"
+                android:textStyle="bold"
+                android:textColor="@color/ecolim_grey_dark"
+                android:layout_marginBottom="4dp"/>
+
+            <View
+                android:layout_width="40dp"
+                android:layout_height="3dp"
+                android:background="@color/ecolim_mint"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Correo electrónico"
+                android:textColor="@color/ecolim_grey_medium"
+                android:textSize="11sp"/>
+            <TextView
+                android:id="@+id/tvPerfilEmail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="usuario@ecolim.com"
+                android:textSize="14sp"
+                android:textColor="@color/ecolim_black"
+                android:layout_marginBottom="14dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Área de trabajo"
+                android:textColor="@color/ecolim_grey_medium"
+                android:textSize="11sp"/>
+            <TextView
+                android:id="@+id/tvPerfilArea"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sin asignar"
+                android:textSize="14sp"
+                android:textColor="@color/ecolim_black"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Botón cerrar sesión -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnCerrarSesion"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginHorizontal="16dp"
+        android:text="Cerrar Sesión"
+        android:backgroundTint="@color/ecolim_grey_dark"
+        android:textColor="@color/ecolim_white"/>
+
+</LinearLayout>

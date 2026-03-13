@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ECOLIM App</string>
+    <string name="app_slogan">Servicio de Limpieza y Mantenimiento</string>
+
+    <string name="hint_email">Correo electrónico</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="btn_login">Iniciar Sesión</string>
+
+    <string name="nav_home">Inicio</string>
+    <string name="nav_nuevo_registro">Nuevo Registro</string>
+    <string name="nav_historial">Historial</string>
+    <string name="nav_reportes">Reportes</string>
+    <string name="nav_perfil">Perfil</string>
+
+    <string name="hint_tipo_residuo">Tipo de residuo</string>
+    <string name="hint_cantidad_kg">Cantidad (kg)</string>
+    <string name="hint_ubicacion">Ubicación</string>
+    <string name="hint_observaciones">Observaciones (opcional)</string>
+    <string name="btn_guardar_registro">Guardar Registro</string>
+
+    <string-array name="tipos_residuo">
+        <item>Seleccionar tipo...</item>
+        <item>Orgánico</item>
+        <item>Plástico</item>
+        <item>Metal</item>
+        <item>Vidrio</item>
+        <item>Peligroso</item>
+    </string-array>
+
+    <string-array name="tipos_residuo_filtro">
+        <item>Todos</item>
+        <item>Orgánico</item>
+        <item>Plástico</item>
+        <item>Metal</item>
+        <item>Vidrio</item>
+        <item>Peligroso</item>
+    </string-array>
+
+    <string name="msg_registro_exitoso">Registro guardado correctamente</string>
+    <string name="msg_error_campos">Por favor completa todos los campos obligatorios</string>
+    <string name="saludo_usuario">Bienvenido, %1$s</string>
+    <string name="fecha_hoy">Hoy: %1$s</string>
+    <string name="fecha_hora_formato">%1$s - %2$s</string>
+    <string name="cantidad_kg_formato">%1$.1f\nkg</string>
+</resources>

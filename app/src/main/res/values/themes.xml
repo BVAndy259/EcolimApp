@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.EcolimApp" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/ecolim_mint</item>
+        <item name="colorPrimaryDark">@color/ecolim_mint_dark</item>
+        <item name="colorAccent">@color/ecolim_grey_dark</item>
+        <item name="android:statusBarColor">@color/ecolim_mint_dark</item>
+        <item name="android:windowBackground">@color/ecolim_white</item>
+    </style>
+
+    <style name="Theme.EcolimApp.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/ecolim_grey_dark</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.EcolimApp</item>
+    </style>
+</resources>

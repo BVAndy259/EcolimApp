@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:title="@string/nav_home"
+            android:icon="@android:drawable/ic_menu_today"/>
+        <item
+            android:id="@+id/nav_nuevo_registro"
+            android:title="@string/nav_nuevo_registro"
+            android:icon="@android:drawable/ic_menu_edit"/>
+        <item
+            android:id="@+id/nav_historial"
+            android:title="@string/nav_historial"
+            android:icon="@android:drawable/ic_menu_recent_history"/>
+        <item
+            android:id="@+id/nav_reportes"
+            android:title="@string/nav_reportes"
+            android:icon="@android:drawable/ic_menu_agenda"/>
+        <item
+            android:id="@+id/nav_perfil"
+            android:title="@string/nav_perfil"
+            android:icon="@android:drawable/ic_menu_myplaces"/>
+    </group>
+</menu>

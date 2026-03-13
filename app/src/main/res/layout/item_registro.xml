@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="14dp">
+
+        <View
+            android:id="@+id/viewColorTipo"
+            android:layout_width="5dp"
+            android:layout_height="match_parent"
+            android:background="@color/ecolim_mint"
+            android:layout_marginEnd="14dp"/>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvTipoResiduo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Plástico"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="@color/ecolim_black"/>
+
+            <TextView
+                android:id="@+id/tvUbicacion"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Planta 2 - Piso 3"
+                android:textColor="@color/ecolim_grey_medium"
+                android:textSize="13sp"
+                android:layout_marginTop="2dp"/>
+
+            <TextView
+                android:id="@+id/tvFechaHora"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="12/03/2026 - 14:35"
+                android:textColor="@color/ecolim_grey_medium"
+                android:textSize="11sp"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvCantidadKg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="12.5\nkg"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="@color/ecolim_mint"
+            android:gravity="center"/>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
