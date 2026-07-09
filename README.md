@@ -57,7 +57,7 @@ Para probar este proyecto en tu entorno local:
 
 1. Clona el repositorio:
    ```bash
-   git clone [https://github.com/tu-usuario/ecolim-app.git](https://github.com/tu-usuario/ecolim-app.git)
+   git clone https://github.com/BVAndy259/EcolimApp.git
    ```
 2. Abre el proyecto utilizando **Android Studio**.
 3. El archivo `google-services.json` ya está configurado para conectarse al entorno de Firebase de desarrollo.
